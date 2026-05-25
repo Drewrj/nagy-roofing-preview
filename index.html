@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nagy Roof and Repair | Morris County's 5-Star Roofer | Morristown, NJ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>
+/* ═══════════════════════════════════════════════════════════════
+   V4 CONTRACTOR PREVIEW — Nagy Roof and Repair
+   ═══════════════════════════════════════════════════════════════ */
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;color:#64748b;background:#fff;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;line-height:1.6;font-size:16px;overflow-x:hidden}
+::selection{background:var(--accent);color:var(--accent-text)}
+img{display:block;max-width:100%}
+
+:root{
+  --brand-dark:#1a1a1a;
+  --brand-dark-rgb:26,26,26;
+  --brand-mid:#2a2a2a;
+  --accent:#c0392b;
+  --accent-hover:#a93226;
+  --accent-text:#ffffff;
+  --accent-rgb:192,57,43;
+  --gray-50:#f8fafc;--gray-100:#f1f5f9;--gray-200:#e2e8f0;
+  --gray-400:#94a3b8;--gray-500:#64748b;--gray-600:#475569;
+  --gray-700:#334155;--gray-800:#1e293b;--gray-900:#0f172a;
+}
+
+.container{max-width:1280px;margin:0 auto;padding:0 24px}
+.heading{font-family:'Space Grotesk',sans-serif;font-weight:600;letter-spacing:-0.025em;line-height:1.15}
+
+/* ─── Section Label Pattern ─── */
+.sec-label{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.sec-label .dash{width:32px;height:1px;background:var(--accent)}
+.sec-label span{font-size:12px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);font-family:'Inter',sans-serif}
+.sec-title{font-size:clamp(28px,4vw,40px);text-transform:uppercase}
+.sec-title-dark{color:var(--gray-900)}
+.sec-title-light{color:#fff}
+.sec-desc{font-size:16px;color:var(--gray-500);line-height:1.625;max-width:448px}
+
+/* ─── Top Bar ─── */
+.top-bar{background:#fff;border-bottom:1px solid var(--gray-100);padding:12px 0}
+.top-bar .container{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:500;color:var(--gray-500)}
+.top-bar-social{display:flex;gap:12px}
+.top-bar-social a{color:var(--gray-400);transition:color 0.2s;text-decoration:none}
+.top-bar-social a:hover{color:var(--brand-dark)}
+.top-bar-social a i{width:16px;height:16px}
+.top-bar-right{display:flex;align-items:center;gap:24px}
+.top-bar-right i{width:16px;height:16px;color:var(--accent);flex-shrink:0}
+.top-bar-right span{display:flex;align-items:center;gap:8px}
+
+/* ─── Navigation ─── */
+.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,0.85);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--gray-100)}
+.nav-inner{max-width:1280px;margin:0 auto;padding:0 24px;height:80px;display:flex;justify-content:space-between;align-items:center}
+.nav-logo{display:flex;align-items:center;gap:8px;text-decoration:none}
+.nav-logo img{height:48px;width:auto}
+.nav-logo-text{font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:600;letter-spacing:-0.025em;color:var(--brand-dark)}
+.nav-links{display:flex;align-items:center;gap:32px}
+.nav-links a{color:var(--gray-600);text-decoration:none;font-size:14px;font-weight:500;transition:color 0.2s}
+.nav-links a:hover{color:var(--brand-dark)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 32px;border-radius:100px;font-size:14px;font-weight:600;text-decoration:none;border:none;cursor:pointer;transition:all 0.2s;font-family:'Inter',sans-serif}
+.btn-accent{background:var(--accent);color:var(--accent-text)}
+.btn-accent:hover{background:var(--accent-hover)}
+.btn-ghost{background:transparent;border:1px solid var(--gray-700);color:#fff}
+.btn-ghost:hover{border-color:var(--gray-500)}
+.btn-sm{padding:12px 24px;font-size:13px}
+.btn i{width:16px;height:16px}
+.btn .btn-icon-circle{background:#fff;padding:4px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.btn .btn-icon-circle i{width:12px;height:12px;color:var(--brand-dark)}
+
+/* ─── Hero ─── */
+.hero{background:var(--brand-dark);padding:80px 0 128px;position:relative;overflow:hidden}
+.hero::before,.hero::after{content:'';position:absolute;top:0;bottom:0;width:128px;opacity:0.1;background-image:radial-gradient(var(--gray-500) 1px,transparent 1px);background-size:20px 20px;pointer-events:none}
+.hero::before{left:0}
+.hero::after{right:0}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;position:relative;z-index:1}
+.hero-text h1{font-size:clamp(32px,5vw,60px);color:#fff;text-transform:uppercase;margin-bottom:24px}
+.hero-text p{font-size:18px;color:var(--gray-400);max-width:512px;line-height:1.625;margin-bottom:40px}
+.hero-buttons{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:64px}
+.hero-social-proof{display:grid;grid-template-columns:1fr 1fr;gap:32px;border-top:1px solid var(--gray-800);padding-top:32px}
+.mini-testimonial{display:flex;flex-direction:column;gap:8px}
+.mini-testimonial .stars{display:flex;gap:2px;color:#fbbf24;margin-bottom:0}
+.mini-testimonial .stars svg{width:12px;height:12px;color:#fbbf24;fill:#fbbf24;stroke:#fbbf24}
+.mini-testimonial .quote{font-size:13px;color:var(--gray-400);line-height:1.5;font-style:italic}
+.mini-testimonial h4{font-size:13px;font-weight:500;color:var(--gray-500)}
+.hero-photo-wrap{position:relative}
+.hero-photo-shadow{position:absolute;inset:0;background:var(--accent);opacity:0.1;border-radius:1.5rem;transform:translate(16px,16px)}
+.hero-photo{position:relative;border-radius:1.5rem;overflow:hidden;height:600px;border:1px solid var(--gray-800)}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.hero-photo-gradient{position:absolute;inset:0;background:linear-gradient(to top,rgba(var(--brand-dark-rgb),0.8),transparent 50%)}
+
+/* ─── Photo Service Cards ─── */
+.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.photo-card{position:relative;border-radius:1rem;overflow:hidden;height:288px;cursor:pointer}
+.photo-card img{width:100%;height:100%;object-fit:cover;transition:transform 0.7s ease}
+.photo-card:hover img{transform:scale(1.1)}
+.photo-card-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.9),rgba(0,0,0,0.2) 50%,transparent)}
+.photo-card-label{position:absolute;bottom:0;left:0;right:0;padding:24px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(255,255,255,0.1);background:rgba(255,255,255,0.05);backdrop-filter:blur(8px)}
+.photo-card-label span{color:#fff;font-size:18px;font-weight:500}
+.photo-card-label i{width:20px;height:20px;color:var(--accent)}
+.photo-card-desc{position:absolute;bottom:60px;left:0;right:0;padding:0 24px;color:rgba(255,255,255,0.75);font-size:13px;line-height:1.5;z-index:2}
+
+/* ─── Area / Stats Dark Section ─── */
+.area-section{background:var(--brand-dark);padding:96px 0;position:relative;overflow:hidden}
+.area-section::before{content:'';position:absolute;inset:0;background-image:url('https://pub.hyperagent.com/api/published/pbf01KSGGK4JX_CA5CHPHPD43R20NZ/IMG_0240.jpg');background-size:cover;background-position:center;opacity:0.15;pointer-events:none}
+.area-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;position:relative;z-index:1}
+.area-map{height:300px;width:100%;opacity:0.4;color:var(--gray-700)}
+.area-stats{display:grid;grid-template-columns:1fr 1fr;gap:32px;border-top:1px solid var(--gray-800);padding-top:32px;margin-top:40px}
+.area-stats .stat-val{font-family:'Space Grotesk',sans-serif;font-size:40px;font-weight:600;color:#fff;margin-bottom:8px}
+.area-stats .stat-label{font-size:14px;color:var(--gray-500)}
+
+/* ─── Feature Cards ─── */
+.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.feature-card{background:var(--gray-50);padding:32px;border-radius:1rem;border:1px solid var(--gray-100);transition:border-color 0.2s}
+.feature-card:hover{border-color:rgba(var(--accent-rgb),0.3)}
+.feature-icon{width:48px;height:48px;background:var(--brand-dark);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:24px}
+.feature-icon i{width:24px;height:24px;color:var(--accent)}
+.feature-card h3{font-size:20px;font-weight:600;color:var(--gray-900);margin-bottom:12px;font-family:'Inter',sans-serif}
+.feature-card p{font-size:16px;color:var(--gray-500);line-height:1.625;margin-bottom:24px}
+.learn-more{font-size:14px;font-weight:500;color:var(--accent);text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:gap 0.2s}
+.learn-more:hover{gap:12px}
+.learn-more i{width:16px;height:16px}
+
+/* ─── About Dark Section ─── */
+.about-section{background:var(--brand-dark);padding:96px 0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.about-photo-wrap{position:relative}
+.about-photo{border-radius:1.5rem;overflow:hidden;height:500px}
+.about-photo img{width:100%;height:100%;object-fit:cover}
+.about-overlay-card{position:absolute;bottom:32px;right:32px;background:var(--accent);padding:32px;border-radius:1rem;max-width:240px;box-shadow:0 25px 50px rgba(0,0,0,0.4)}
+.about-overlay-card i{width:40px;height:40px;color:var(--accent-text);margin-bottom:16px}
+.about-overlay-card .overlay-val{font-family:'Space Grotesk',sans-serif;font-size:36px;font-weight:600;color:var(--accent-text);margin-bottom:4px}
+.about-overlay-card .overlay-label{font-size:14px;font-weight:500;color:var(--accent-text);opacity:0.8}
+.about-text p{font-size:16px;color:var(--gray-400);line-height:1.625;margin-bottom:24px}
+.about-bottom-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;border-top:1px solid var(--gray-800);padding-top:32px;margin-top:40px}
+.about-bottom-stats .stat-val{font-family:'Space Grotesk',sans-serif;font-size:30px;font-weight:600;color:#fff;margin-bottom:8px}
+.about-bottom-stats .stat-label{font-size:12px;color:var(--gray-500);text-transform:uppercase;letter-spacing:0.05em}
+
+/* ─── FAQ ─── */
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.faq-items{display:flex;flex-direction:column;gap:16px}
+.faq-item{background:var(--gray-50);border-radius:12px;border:1px solid transparent;cursor:pointer;transition:all 0.2s;overflow:hidden}
+.faq-item:hover{border-color:var(--gray-200)}
+.faq-item[open]{background:#fff;box-shadow:0 20px 40px -12px rgba(0,0,0,0.06);border-color:var(--gray-200)}
+.faq-item summary{padding:16px;display:flex;justify-content:space-between;align-items:center;font-size:16px;font-weight:500;color:var(--gray-900);list-style:none;user-select:none}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-chevron{transition:transform 0.2s}
+.faq-chevron i{width:20px;height:20px;color:var(--gray-400)}
+.faq-item[open] .faq-chevron{transform:rotate(180deg)}
+.faq-item p{padding:0 16px 16px;font-size:16px;color:var(--gray-500);line-height:1.625}
+.faq-photo{border-radius:1.5rem;overflow:hidden;position:relative}
+.faq-photo img{width:100%;height:100%;object-fit:cover;min-height:500px}
+.faq-photo-gradient{position:absolute;inset:0;background:linear-gradient(to top,rgba(var(--brand-dark-rgb),0.6),transparent 50%)}
+
+/* ─── Testimonials Dark ─── */
+.testimonials-section{background:var(--brand-dark);padding:96px 0}
+.testimonials-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:48px}
+.testimonial-card{background:var(--brand-mid);padding:32px;border-radius:1rem;border:1px solid rgba(255,255,255,0.05);display:flex;flex-direction:column;justify-content:space-between}
+.testimonial-card .star-row{display:flex;gap:4px;margin-bottom:20px}
+.testimonial-card .star-row svg{width:16px;height:16px;color:#fbbf24;fill:#fbbf24;stroke:#fbbf24}
+.testimonial-card .review-text{font-size:16px;color:rgba(255,255,255,0.7);line-height:1.625;font-style:italic;margin-bottom:24px;flex:1}
+.review-author{border-top:1px solid rgba(255,255,255,0.06);padding-top:20px}
+.review-author strong{display:block;font-size:14px;font-weight:600;color:#fff;margin-bottom:2px}
+.review-author span{font-size:12px;color:var(--gray-500)}
+
+/* ─── Contact Form ─── */
+.contact-section{padding:96px 0;border-bottom:1px solid var(--gray-200)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.contact-form{display:flex;flex-direction:column;gap:16px}
+.contact-form input,.contact-form textarea{width:100%;padding:14px 16px;border:1px solid var(--gray-200);border-radius:12px;font-size:15px;font-family:'Inter',sans-serif;background:var(--gray-50);transition:border-color 0.2s;color:var(--gray-900)}
+.contact-form input:focus,.contact-form textarea:focus{outline:none;border-color:var(--accent)}
+.contact-form textarea{min-height:120px;resize:vertical}
+.contact-info-card{background:var(--brand-dark);padding:40px;border-radius:1.5rem;color:#fff}
+.contact-info-card h3{font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:600;margin-bottom:8px}
+.contact-info-card>p{color:var(--gray-400);font-size:15px;margin-bottom:32px;line-height:1.6}
+.contact-info-item{display:flex;align-items:center;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,0.08)}
+.contact-info-item i{width:20px;height:20px;color:var(--accent);flex-shrink:0}
+.contact-info-item a{color:var(--gray-400);text-decoration:none;font-size:15px;transition:color 0.2s}
+.contact-info-item a:hover{color:#fff}
+.contact-info-item span{color:var(--gray-400);font-size:15px}
+
+/* ─── Footer ─── */
+.footer{background:var(--brand-dark);padding:80px 0 40px;border-top:1px solid var(--gray-800)}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,0.08);margin-bottom:32px}
+.footer-brand{display:flex;align-items:center;gap:8px;margin-bottom:24px}
+.footer-brand img{height:48px;width:auto}
+.footer-brand span{font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:600;color:#fff;letter-spacing:-0.025em}
+.footer-desc{font-size:14px;color:var(--gray-500);line-height:1.625;max-width:300px;margin-bottom:32px}
+.footer-social{display:flex;gap:12px}
+.footer-social a{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,0.05);display:flex;align-items:center;justify-content:center;color:var(--gray-400);transition:all 0.2s;text-decoration:none}
+.footer-social a:hover{background:var(--accent);color:var(--accent-text)}
+.footer-social a i{width:16px;height:16px}
+.footer h4{font-size:14px;font-weight:600;color:#fff;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:24px}
+.footer ul{list-style:none;display:flex;flex-direction:column;gap:16px}
+.footer ul a{color:var(--gray-500);text-decoration:none;font-size:14px;font-weight:500;transition:color 0.2s}
+.footer ul a:hover{color:var(--accent)}
+.footer-contact-item{display:flex;align-items:center;gap:12px}
+.footer-contact-item i{width:20px;height:20px;color:var(--accent);flex-shrink:0}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--gray-500)}
+.footer-bottom a{color:var(--gray-500);text-decoration:none;transition:color 0.2s}
+.footer-bottom a:hover{color:var(--accent)}
+
+/* ═══ Sticky Mobile CTA ═══ */
+.sticky-phone-cta{display:none;position:fixed;bottom:0;left:0;right:0;z-index:200;background:var(--accent);padding:14px 24px;text-align:center}
+.sticky-phone-cta a{color:#fff;text-decoration:none;font-size:16px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:10px;font-family:'Inter',sans-serif}
+.sticky-phone-cta a i{width:18px;height:18px}
+
+/* ═══ Animations ═══ */
+[data-reveal]{opacity:0;transform:translateY(30px);filter:blur(8px);transition:all 0.8s cubic-bezier(0.16,1,0.3,1)}
+[data-reveal].visible{opacity:1;transform:none;filter:blur(0)}
+[data-reveal].visible{transition-delay:var(--delay,0s)}
+.photo-grid.visible .photo-card,
+.feature-grid.visible .feature-card,
+.testimonials-grid.visible .testimonial-card{opacity:1;transform:none;filter:blur(0)}
+.photo-card,.feature-card,.testimonial-card{opacity:0;transform:translateY(20px);filter:blur(6px);transition:opacity 0.6s cubic-bezier(0.16,1,0.3,1),transform 0.6s cubic-bezier(0.16,1,0.3,1),filter 0.6s cubic-bezier(0.16,1,0.3,1),box-shadow 0.3s,border-color 0.3s}
+.photo-grid.visible .photo-card:nth-child(1),.feature-grid.visible .feature-card:nth-child(1){transition-delay:0.05s}
+.photo-grid.visible .photo-card:nth-child(2),.feature-grid.visible .feature-card:nth-child(2){transition-delay:0.12s}
+.photo-grid.visible .photo-card:nth-child(3),.feature-grid.visible .feature-card:nth-child(3){transition-delay:0.19s}
+.photo-grid.visible .photo-card:nth-child(4),.feature-grid.visible .feature-card:nth-child(4){transition-delay:0.26s}
+.photo-grid.visible .photo-card:nth-child(5){transition-delay:0.33s}
+.photo-grid.visible .photo-card:nth-child(6){transition-delay:0.40s}
+.testimonials-grid.visible .testimonial-card:nth-child(1){transition-delay:0.05s}
+.testimonials-grid.visible .testimonial-card:nth-child(2){transition-delay:0.15s}
+.testimonials-grid.visible .testimonial-card:nth-child(3){transition-delay:0.25s}
+.testimonials-grid.visible .testimonial-card:nth-child(4){transition-delay:0.35s}
+
+/* ═══ Responsive ═══ */
+@media(max-width:1024px){
+  .hero-grid,.area-grid,.about-grid,.faq-grid,.contact-grid{grid-template-columns:1fr}
+  .photo-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-photo{height:400px}
+  .about-photo{height:360px}
+  .testimonials-grid{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .top-bar{display:none}
+  .nav-links{display:none}
+  .hero{padding:60px 0 80px}
+  .hero-grid{gap:40px}
+  .hero-text h1{font-size:32px}
+  .hero-social-proof{grid-template-columns:1fr;gap:24px}
+  .hero-photo{height:300px}
+  .photo-grid{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  .testimonials-grid{grid-template-columns:1fr}
+  .about-bottom-stats{grid-template-columns:1fr;gap:24px}
+  .about-photo{height:280px}
+  .faq-photo{display:none}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;gap:12px;text-align:center}
+  .area-grid{gap:40px}
+  .area-stats{grid-template-columns:1fr 1fr}
+  section{padding:64px 0}
+  .area-section,.about-section,.testimonials-section{padding:64px 0}
+  .sticky-phone-cta{display:block}
+  body{padding-bottom:72px}
+}
+</style>
+</head>
+<body>
+
+<!-- ─── Top Bar ─── -->
+<div class="top-bar">
+  <div class="container">
+    <div class="top-bar-social">
+      <a href="https://www.facebook.com/profile.php?id=348863612180299" target="_blank" rel="noopener noreferrer"><i data-lucide="facebook" stroke-width="1.5"></i></a>
+      <a href="https://www.instagram.com/nagyroofandrepair" target="_blank" rel="noopener noreferrer"><i data-lucide="instagram" stroke-width="1.5"></i></a>
+    </div>
+    <div class="top-bar-right">
+      <span><i data-lucide="phone" stroke-width="1.5"></i> (973) 657-6249</span>
+      <span><i data-lucide="clock" stroke-width="1.5"></i> Mon-Fri 7am-5pm, Sat 9am-3pm</span>
+    </div>
+  </div>
+</div>
+
+<!-- ─── Navigation ─── -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <img src="https://pub.hyperagent.com/api/published/pbf01KSGKQFEY_M3MC7YHJHF3GMGDH/nagy_logo.jpg" alt="Nagy Roof and Repair">
+    </a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="tel:9736576249" class="btn btn-accent btn-sm">Get a Quote</a>
+  </div>
+</nav>
+
+<!-- ─── Hero ─── -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-text" data-reveal style="--delay:0s">
+        <h1 class="heading">Your Roof.<br>Our Reputation.</h1>
+        <p>Keith Nagy answers every call and is on every job. That's why 84 families gave us a perfect 5-star rating.</p>
+        <div class="hero-buttons">
+          <a href="tel:9736576249" class="btn btn-accent">(973) 657-6249 <span class="btn-icon-circle"><i data-lucide="phone" stroke-width="2"></i></span></a>
+          <a href="#services" class="btn btn-ghost">Explore Our Services</a>
+        </div>
+        <div class="hero-social-proof">
+          <div class="mini-testimonial">
+            <div class="stars"><i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i></div>
+            <p class="quote">"Keith was incredibly responsive and came out to assess the damage right away."</p>
+            <h4>- Joseph Costello</h4>
+          </div>
+          <div class="mini-testimonial">
+            <div class="stars"><i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i></div>
+            <p class="quote">"Keith replaced our roof and skylights. He was professional, punctual and did an amazing job."</p>
+            <h4>- Catherine LaGrasta</h4>
+          </div>
+        </div>
+      </div>
+      <div class="hero-photo-wrap" data-reveal style="--delay:0.2s">
+        <div class="hero-photo-shadow"></div>
+        <div class="hero-photo">
+          <img src="https://cdn.hswstatic.com/gif/How-to-install-architectural-shingles.jpg" alt="Workers installing shingles on a roof">
+          <div class="hero-photo-gradient"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Services: Photo Cards ─── -->
+<section style="padding:96px 0" id="services">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:64px" data-reveal>
+      <div>
+        <div class="sec-label"><span class="dash"></span><span>Services</span></div>
+        <h2 class="heading sec-title sec-title-dark">What We Do</h2>
+      </div>
+      <p class="sec-desc">From full tear-offs to flashing repairs, Keith and his crew handle every roofing and exterior project start to finish.</p>
+    </div>
+    <div class="photo-grid">
+      <div class="photo-card">
+        <img src="https://roofmaxx.com/learning-hub/wp-content/uploads/2021/02/25-roof-maxx-how-to-install-roof-shingles.jpg" alt="Roof Replacement">
+        <div class="photo-card-overlay"></div>
+        <p class="photo-card-desc">Complete tear-off and replacement with Owens Corning architectural shingles and full warranty coverage.</p>
+        <div class="photo-card-label">
+          <span>Roof Replacement</span>
+          <i data-lucide="arrow-up-right" stroke-width="1.5"></i>
+        </div>
+      </div>
+      <div class="photo-card">
+        <img src="https://pub.hyperagent.com/api/published/pbf01KSGGK44N_S2R7GET12JS2E5MB/IMG_8547.jpg" alt="Roof Repair">
+        <div class="photo-card-overlay"></div>
+        <p class="photo-card-desc">Leak detection, missing shingle replacement, storm damage patches, and emergency tarping when you need it fast.</p>
+        <div class="photo-card-label">
+          <span>Roof Repair</span>
+          <i data-lucide="arrow-up-right" stroke-width="1.5"></i>
+        </div>
+      </div>
+      <div class="photo-card">
+        <img src="https://www.veluxusa.com/images/installation/hero@2x.jpg" alt="Skylight Installation">
+        <div class="photo-card-overlay"></div>
+        <p class="photo-card-desc">Velux certified installer. New skylights, replacements, and sun tunnels with leak-free flashing kits.</p>
+        <div class="photo-card-label">
+          <span>Skylight Installation</span>
+          <i data-lucide="arrow-up-right" stroke-width="1.5"></i>
+        </div>
+      </div>
+      <div class="photo-card">
+        <img src="https://www.blackmoosechimney.com/wp-content/uploads/2020/08/DJI_0720.jpg" alt="Chimney Flashing">
+        <div class="photo-card-overlay"></div>
+        <p class="photo-card-desc">Step and counter flashing, cricket installation, and full chimney waterproofing to stop leaks at the source.</p>
+        <div class="photo-card-label">
+          <span>Chimney Flashing</span>
+          <i data-lucide="arrow-up-right" stroke-width="1.5"></i>
+        </div>
+      </div>
+      <div class="photo-card">
+        <img src="https://www.legacy-exteriors.com/wp-content/uploads/2023/03/Seamless-Gutters-Madison-Sun-Prairie-WI-Gutter-Guards-15.jpg" alt="Gutter Services">
+        <div class="photo-card-overlay"></div>
+        <p class="photo-card-desc">Seamless aluminum gutter installation, downspout routing, gutter guards, and seasonal cleanouts.</p>
+        <div class="photo-card-label">
+          <span>Gutter Services</span>
+          <i data-lucide="arrow-up-right" stroke-width="1.5"></i>
+        </div>
+      </div>
+      <div class="photo-card">
+        <img src="https://media.angi.com/s3fs-public/Vinyl-siding-installation-house.jpeg?impolicy=leadImage" alt="Siding">
+        <div class="photo-card-overlay"></div>
+        <p class="photo-card-desc">Vinyl and fiber cement siding installation and repair. Full exterior protection that looks sharp for decades.</p>
+        <div class="photo-card-label">
+          <span>Siding</span>
+          <i data-lucide="arrow-up-right" stroke-width="1.5"></i>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:48px" data-reveal>
+      <a href="#contact" class="btn btn-accent btn-sm">All Services <i data-lucide="arrow-right" stroke-width="2"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Service Areas: Dark Stats ─── -->
+<section class="area-section" id="areas">
+  <div class="container">
+    <div class="area-grid">
+      <div data-reveal>
+        <svg viewBox="0 0 400 250" class="area-map" fill="currentColor">
+          <defs><pattern id="dotP" x="0" y="0" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="currentColor"/></pattern></defs>
+          <path d="M20,50 Q50,20 100,30 T180,60 T250,40 T350,60 L380,150 Q300,200 200,180 T50,150 Z" fill="url(#dotP)"/>
+          <circle cx="280" cy="100" r="5" fill="var(--accent)" style="animation:ping 2s cubic-bezier(0,0,0.2,1) infinite"/>
+          <circle cx="280" cy="100" r="4" fill="var(--accent)"/>
+        </svg>
+        <style>@keyframes ping{75%,100%{transform:scale(2);opacity:0}}</style>
+      </div>
+      <div data-reveal style="--delay:0.15s">
+        <div class="sec-label"><span class="dash"></span><span>Service Area</span></div>
+        <h2 class="heading sec-title sec-title-light">Serving Morris County</h2>
+        <p style="color:var(--gray-400);margin-top:24px;line-height:1.625">Proudly serving Morristown, Randolph, Mendham, Morris Plains, Parsippany, Denville, Chatham, and Madison. Keith personally inspects every job within a 20-mile radius.</p>
+        <div class="area-stats">
+          <div>
+            <div class="stat-val heading">5.0<span style="font-size:20px;color:#fbbf24">&#9733;</span></div>
+            <div class="stat-label">Average Rating</div>
+          </div>
+          <div>
+            <div class="stat-val heading">84+</div>
+            <div class="stat-label">Five-Star Reviews</div>
+          </div>
+          <div>
+            <div class="stat-val heading">15+</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div>
+            <div class="stat-val heading">OC</div>
+            <div class="stat-label">Owens Corning Preferred</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Why Us: Feature Cards ─── -->
+<section style="padding:96px 0" id="why">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:64px" data-reveal>
+      <div>
+        <div class="sec-label"><span class="dash"></span><span>Why Us?</span></div>
+        <h2 class="heading sec-title sec-title-dark">Owner on Every Job</h2>
+      </div>
+      <p class="sec-desc">Keith Nagy isn't a salesman who hands you off. He answers your call, inspects your roof, and leads the crew from start to finish.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="feature-icon"><i data-lucide="user-check" stroke-width="1.5"></i></div>
+        <h3>Owner-Operator</h3>
+        <p>Keith is on every job site, not behind a desk. You get direct access to the person doing the work, every single time.</p>
+        <a href="#contact" class="learn-more">Learn more <i data-lucide="arrow-right" stroke-width="2"></i></a>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i data-lucide="shield-check" stroke-width="1.5"></i></div>
+        <h3>Owens Corning Preferred</h3>
+        <p>Only the top tier of roofers earn Preferred Contractor status. That means better warranties and manufacturer-backed quality assurance.</p>
+        <a href="#contact" class="learn-more">Learn more <i data-lucide="arrow-right" stroke-width="2"></i></a>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i data-lucide="sun" stroke-width="1.5"></i></div>
+        <h3>Velux Certified Installer</h3>
+        <p>Factory-trained for skylight installations and replacements. Proper flashing, no leaks, and a clean finish every time.</p>
+        <a href="#contact" class="learn-more">Learn more <i data-lucide="arrow-right" stroke-width="2"></i></a>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i data-lucide="star" stroke-width="1.5"></i></div>
+        <h3>84 Five-Star Reviews</h3>
+        <p>A perfect 5.0 rating isn't luck. It's the result of honest pricing, clean work, and treating every home like it's our own.</p>
+        <a href="#contact" class="learn-more">Learn more <i data-lucide="arrow-right" stroke-width="2"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── About: Dark with Photo ─── -->
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-photo-wrap" data-reveal>
+        <div class="about-photo">
+          <img src="https://pub.hyperagent.com/api/published/pbf01KSGGK3E4_750DQQYX9KG7VDSH/IMG_0507.jpg" alt="Nagy Roof and Repair completed project">
+        </div>
+        <div class="about-overlay-card">
+          <i data-lucide="award" stroke-width="1.5"></i>
+          <div class="overlay-val heading">5.0</div>
+          <div class="overlay-label">Perfect Rating</div>
+        </div>
+      </div>
+      <div class="about-text" data-reveal style="--delay:0.15s">
+        <div class="sec-label"><span class="dash"></span><span>About Us</span></div>
+        <h2 class="heading sec-title sec-title-light" style="margin-bottom:24px">Meet Keith Nagy</h2>
+        <p>Keith Nagy has spent over 15 years protecting Morris County homes. As an owner-operator, he personally answers every call, inspects every roof, and leads every crew. No sales reps, no subcontractors, no runaround.</p>
+        <p>Nagy Roof and Repair holds Owens Corning Preferred Contractor status, Velux Certified Installer credentials, and was named a Nextdoor Neighborhood Favorite. When Keith puts his name on a job, the work speaks for itself.</p>
+        <a href="#contact" class="learn-more" style="margin-bottom:0">Get in touch <i data-lucide="arrow-right" stroke-width="2"></i></a>
+        <div class="about-bottom-stats">
+          <div>
+            <div class="stat-val heading">15+</div>
+            <div class="stat-label">Years in Business</div>
+          </div>
+          <div>
+            <div class="stat-val heading">84+</div>
+            <div class="stat-label">Five-Star Reviews</div>
+          </div>
+          <div>
+            <div class="stat-val heading">3</div>
+            <div class="stat-label">Industry Certifications</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FAQ ─── -->
+<section style="padding:96px 0" id="faq">
+  <div class="container">
+    <div class="faq-grid">
+      <div>
+        <div class="sec-label" data-reveal><span class="dash"></span><span>FAQ</span></div>
+        <h2 class="heading sec-title sec-title-dark" style="margin-bottom:40px" data-reveal>Frequently Asked Questions</h2>
+        <div class="faq-items" data-reveal style="--delay:0.1s">
+          <details class="faq-item">
+            <summary>How long does a roof replacement take? <span class="faq-chevron"><i data-lucide="chevron-down" stroke-width="1.5"></i></span></summary>
+            <p>Most residential roof replacements are completed in 1-3 days depending on the size and complexity. Keith will walk you through the timeline during your free inspection so there are no surprises.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Are you licensed and insured? <span class="faq-chevron"><i data-lucide="chevron-down" stroke-width="1.5"></i></span></summary>
+            <p>Yes. Nagy Roof and Repair is fully licensed and insured in the state of New Jersey. We carry general liability and workers' compensation coverage for every job.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What brands of shingles do you install? <span class="faq-chevron"><i data-lucide="chevron-down" stroke-width="1.5"></i></span></summary>
+            <p>As an Owens Corning Preferred Contractor, we primarily install their Duration and TruDefinition lines. These come with enhanced manufacturer warranties that only Preferred Contractors can offer.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do you offer free inspections? <span class="faq-chevron"><i data-lucide="chevron-down" stroke-width="1.5"></i></span></summary>
+            <p>Absolutely. Keith personally comes out for every inspection. He'll assess the condition of your roof, take photos, and give you an honest recommendation with no pressure to commit.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can you help with insurance claims? <span class="faq-chevron"><i data-lucide="chevron-down" stroke-width="1.5"></i></span></summary>
+            <p>Yes. If your roof has storm damage, Keith will document everything and work directly with your insurance adjuster to make the claims process as smooth as possible.</p>
+          </details>
+        </div>
+        <div style="margin-top:40px" data-reveal>
+          <a href="tel:9736576249" class="btn btn-accent btn-sm">Ask Us Anything <i data-lucide="message-circle" stroke-width="2"></i></a>
+        </div>
+      </div>
+      <div class="faq-photo" data-reveal style="--delay:0.2s">
+        <img src="https://pub.hyperagent.com/api/published/pbf01KSGGK3XZ_YMP2XJ8VA75DYTAE/IMG_4690.jpg" alt="Nagy Roof and Repair elevated angle roof photo">
+        <div class="faq-photo-gradient"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Testimonials ─── -->
+<section class="testimonials-section" id="reviews">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:16px" data-reveal>
+      <div>
+        <div class="sec-label"><span class="dash"></span><span>Testimonials</span></div>
+        <h2 class="heading sec-title sec-title-light">What Our Customers Say</h2>
+      </div>
+      <p class="sec-desc" style="color:var(--gray-400)">84 five-star reviews from homeowners across Morris County. Here's what they have to say about working with Keith.</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="star-row">
+          <i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i>
+        </div>
+        <p class="review-text">"Keith was incredibly responsive and came out to assess the damage right away. He repaired the roof quickly and at a very fair price. I highly recommend Nagy Roof and Repair!"</p>
+        <div class="review-author">
+          <div><strong>- Joseph Costello</strong><span>Morristown, NJ</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="star-row">
+          <i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i>
+        </div>
+        <p class="review-text">"Keith replaced our roof and skylights. He was professional, punctual and did an amazing job. The crew was neat and respectful of our property. Would use them again in a heartbeat."</p>
+        <div class="review-author">
+          <div><strong>- Catherine LaGrasta</strong><span>Morris County, NJ</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="star-row">
+          <i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i>
+        </div>
+        <p class="review-text">"We had Keith replace our roof and he did an outstanding job. He was fair with pricing and kept us informed throughout the entire process."</p>
+        <div class="review-author">
+          <div><strong>- Beth Bachmann</strong><span>Morris County, NJ</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="star-row">
+          <i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i><i data-lucide="star" stroke-width="1.5"></i>
+        </div>
+        <p class="review-text">"Keith is honest, reliable and does excellent work. He replaced our roof and it looks fantastic. Very happy with the whole experience."</p>
+        <div class="review-author">
+          <div><strong>- Chuck Parr</strong><span>Morris County, NJ</span></div>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:48px" data-reveal>
+      <a href="#contact" class="btn btn-accent btn-sm">View All Reviews <i data-lucide="arrow-right" stroke-width="2"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Contact Form ─── -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div style="margin-bottom:64px" data-reveal>
+      <div class="sec-label"><span class="dash"></span><span>Contact</span></div>
+      <h2 class="heading sec-title sec-title-dark">Get Your Free Estimate</h2>
+    </div>
+    <div class="contact-grid">
+      <form class="contact-form" data-reveal action="mailto:NagyRoofandRepair@gmail.com" method="post" enctype="text/plain">
+        <input type="text" name="Name" placeholder="Your Name" required>
+        <input type="email" name="Email" placeholder="Your Email" required>
+        <input type="tel" name="Phone" placeholder="Your Phone Number">
+        <textarea name="Message" placeholder="Tell us about your project..." rows="5"></textarea>
+        <button type="submit" class="btn btn-accent" style="width:fit-content">Send Message <i data-lucide="send" stroke-width="2"></i></button>
+      </form>
+      <div class="contact-info-card" data-reveal style="--delay:0.15s">
+        <h3>Talk to Keith Directly</h3>
+        <p>Skip the form and call Keith. He answers his own phone and can usually get out for an inspection within 48 hours.</p>
+        <div class="contact-info-item">
+          <i data-lucide="phone" stroke-width="1.5"></i>
+          <a href="tel:9736576249">(973) 657-6249</a>
+        </div>
+        <div class="contact-info-item">
+          <i data-lucide="mail" stroke-width="1.5"></i>
+          <a href="mailto:NagyRoofandRepair@gmail.com">NagyRoofandRepair@gmail.com</a>
+        </div>
+        <div class="contact-info-item">
+          <i data-lucide="map-pin" stroke-width="1.5"></i>
+          <span>Morristown, NJ (Morris County)</span>
+        </div>
+        <div class="contact-info-item">
+          <i data-lucide="clock" stroke-width="1.5"></i>
+          <span>Mon-Fri 7am-5pm, Sat 9am-3pm</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Footer ─── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="https://pub.hyperagent.com/api/published/pbf01KSGKQFEY_M3MC7YHJHF3GMGDH/nagy_logo.jpg" alt="Nagy Roof and Repair">
+        </div>
+        <p class="footer-desc">Owner-operated roofing in Morris County. Keith Nagy personally handles every inspection, estimate, and job. 15+ years, 84 five-star reviews, zero shortcuts.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/profile.php?id=348863612180299" target="_blank" rel="noopener noreferrer"><i data-lucide="facebook" stroke-width="1.5"></i></a>
+          <a href="https://www.instagram.com/nagyroofandrepair" target="_blank" rel="noopener noreferrer"><i data-lucide="instagram" stroke-width="1.5"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Roof Replacement</a></li>
+          <li><a href="#services">Roof Repair</a></li>
+          <li><a href="#services">Skylight Installation</a></li>
+          <li><a href="#services">Chimney Flashing</a></li>
+          <li><a href="#services">Gutter Services</a></li>
+          <li><a href="#services">Siding</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#reviews">Testimonials</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:9736576249" class="footer-contact-item"><i data-lucide="phone" stroke-width="1.5"></i> (973) 657-6249</a></li>
+          <li><a href="#contact" class="footer-contact-item"><i data-lucide="map-pin" stroke-width="1.5"></i> Morristown, NJ</a></li>
+          <li><a href="mailto:NagyRoofandRepair@gmail.com" class="footer-contact-item"><i data-lucide="mail" stroke-width="1.5"></i> NagyRoofandRepair@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Nagy Roof and Repair. All rights reserved.</p>
+      <div style="display:flex;gap:24px">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ─── Sticky Mobile CTA ─── -->
+<div class="sticky-phone-cta">
+  <a href="tel:9736576249"><i data-lucide="phone" stroke-width="2"></i> Call (973) 657-6249</a>
+</div>
+
+<script>
+(function(){
+  lucide.createIcons();
+  // Gold stars: force fill and stroke on all star SVGs
+  document.querySelectorAll('.star-row svg, .stars svg').forEach(function(s){
+    s.style.fill='#fbbf24';
+    s.style.stroke='#fbbf24';
+    s.style.color='#fbbf24';
+  });
+  // Scroll reveal
+  var els=document.querySelectorAll('[data-reveal]');
+  var grids=document.querySelectorAll('.photo-grid,.feature-grid,.testimonials-grid');
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}
+    });
+  },{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(el){io.observe(el)});
+  grids.forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
